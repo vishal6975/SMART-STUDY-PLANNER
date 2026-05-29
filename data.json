@@ -1,0 +1,162 @@
+[
+    {
+        "subject": "java",
+        "exam_date": "2026-08-06",
+        "tasks": [
+            {
+                "day": 1,
+                "topics": [
+                    "Java Introduction"
+                ],
+                "completed": false
+            },
+            {
+                "day": 2,
+                "topics": [
+                    "JDK Setup"
+                ],
+                "completed": false
+            },
+            {
+                "day": 3,
+                "topics": [
+                    "Variables"
+                ],
+                "completed": false
+            },
+            {
+                "day": 4,
+                "topics": [
+                    "Data Types"
+                ],
+                "completed": false
+            },
+            {
+                "day": 5,
+                "topics": [
+                    "Operators"
+                ],
+                "completed": false
+            },
+            {
+                "day": 6,
+                "topics": [
+                    "If Else"
+                ],
+                "completed": false
+            },
+            {
+                "day": 7,
+                "topics": [
+                    "Loops"
+                ],
+                "completed": false
+            },
+            {
+                "day": 8,
+                "topics": [
+                    "Arrays"
+                ],
+                "completed": false
+            },
+            {
+                "day": 9,
+                "topics": [
+                    "Methods"
+                ],
+                "completed": false
+            },
+            {
+                "day": 10,
+                "topics": [
+                    "Classes"
+                ],
+                "completed": false
+            },
+            {
+                "day": 11,
+                "topics": [
+                    "Objects"
+                ],
+                "completed": false
+            },
+            {
+                "day": 12,
+                "topics": [
+                    "Constructors"
+                ],
+                "completed": false
+            },
+            {
+                "day": 13,
+                "topics": [
+                    "Inheritance"
+                ],
+                "completed": false
+            },
+            {
+                "day": 14,
+                "topics": [
+                    "Polymorphism"
+                ],
+                "completed": false
+            },
+            {
+                "day": 15,
+                "topics": [
+                    "Abstraction"
+                ],
+                "completed": false
+            },
+            {
+                "day": 16,
+                "topics": [
+                    "Interfaces"
+                ],
+                "completed": false
+            },
+            {
+                "day": 17,
+                "topics": [
+                    "Collections"
+                ],
+                "completed": false
+            },
+            {
+                "day": 18,
+                "topics": [
+                    "Exception Handling"
+                ],
+                "completed": false
+            },
+            {
+                "day": 19,
+                "topics": [
+                    "File Handling"
+                ],
+                "completed": false
+            },
+            {
+                "day": 20,
+                "topics": [
+                    "JDBC"
+                ],
+                "completed": false
+            },
+            {
+                "day": 21,
+                "topics": [
+                    "Mini Project"
+                ],
+                "completed": false
+            },
+            {
+                "day": 22,
+                "topics": [
+                    "Final Revision"
+                ],
+                "completed": false
+            }
+        ]
+    }
+]

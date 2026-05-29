@@ -1,0 +1,118 @@
+```html id="59m8fy"
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Study Planner</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📚 Smart Study Planner</h1>
+
+        <!-- FORM -->
+        <form action="/add"
+              method="POST"
+              class="planner-form">
+
+            <input
+                type="text"
+                name="subject"
+                placeholder="Enter Subject"
+                required>
+
+            <input
+                type="date"
+                name="exam_date"
+                required>
+
+            <button type="submit">
+                Generate Plan
+            </button>
+
+        </form>
+
+        <!-- STUDY PLANS -->
+        <div class="plans">
+
+            {% for plan in plans %}
+
+                <div class="card">
+
+                    <h2>
+                        {{ plan.subject }}
+                    </h2>
+
+                    <p>
+
+                        <strong>
+                            Exam Date:
+                        </strong>
+
+                        {{ plan.exam_date }}
+
+                    </p>
+
+                    <h3>
+                        Daily Study Plan
+                    </h3>
+
+                    <div class="tasks">
+
+                        {% for task in plan.tasks %}
+
+                            <div class="task-box">
+
+                                <h4>
+                                    📅 Day {{ task.day }}
+                                </h4>
+
+                                <ul>
+
+                                    {% for topic in task.topics %}
+
+                                        <li>
+                                            ✅ {{ topic }}
+                                        </li>
+
+                                    {% endfor %}
+
+                                </ul>
+
+                            </div>
+
+                        {% endfor %}
+
+                    </div>
+
+                    <a href="/delete/{{ loop.index0 }}"
+                       class="delete-btn">
+
+                        Delete Plan
+
+                    </a>
+
+                </div>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
+```
